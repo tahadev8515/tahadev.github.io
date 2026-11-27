@@ -1,0 +1,40 @@
+PRIVACY POLICY — SKYSTRIDE
+Studio: tggames
+Package ID: com.tggmes.skystride
+Version: 1.0.0
+Effective Date: November 2026
+
+1. LOCAL SAVE DATA & PREFERENCES
+SkyStride stores your campaign progress, unlocked gear, weapon blueprints,
+currency balances, daily login streak, and audio/control settings locally on
+your device. Portable JSON backup and full erase tools remain available inside
+the in-game Settings and Privacy screens at all times.
+
+2. ADVERTISING & GOOGLE ADMOB
+On Android builds, SkyStride uses Google AdMob
+(App ID: ca-app-pub-6784581060923684~8136791028) to serve non-intrusive menu
+banners, paced transition interstitials, and optional opt-in rewarded ads.
+Google and its advertising partners may process device advertising IDs,
+coarse network information, and ad interaction metrics subject to your User
+Messaging Platform (UMP) consent choice. You may toggle Non-Personalized Ads
+inside the in-game Privacy panel at any time.
+
+3. OPTIONAL LEADERBOARD & CALLSIGN SUBMISSIONS
+When you explicitly opt in to Global Leaderboards, your chosen display
+callsign, equipped cosmetic identifiers, and top run scores/distances are
+transmitted to the SkyStride leaderboard service so other players can view
+rankings. You can disable leaderboard participation at any time in Privacy
+Settings.
+
+4. DEVICE DIAGNOSTICS, CHILDREN'S PRIVACY & DATA DELETION
+SkyStride inspects local WebGL renderer capabilities strictly on-device to
+calibrate graphics quality and frame pacing without uploading hardware
+identifiers. SkyStride does not knowingly collect personal information from
+children under 13 (or applicable age of digital consent). At any time, you may
+export a save backup, opt out of leaderboards or personalized ads, or
+permanently erase all local save and server leaderboard records via the in-game
+Privacy -> Erase Local Save & Remove Leaderboard Records control.
+
+5. POLICY UPDATES
+We may update this Privacy Policy from time to time to reflect app updates or
+legal requirements. Any changes will be published with a revised effective date.

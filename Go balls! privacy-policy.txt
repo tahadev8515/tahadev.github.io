@@ -1,13 +1,13 @@
 PRIVACY POLICY — BALLS GO!
 
-Effective Date: December 1, 2026
+Effective Date: December 29, 2026
 Application Name: Balls Go!
 Package ID: com.tggames.goballs
 Developer / Publisher: tggames
 Contact Email: tahadev8515@gmail.com
 
 1. OVERVIEW
-tggames ("we", "our", or "us") built the mobile game "Balls Go!" (package com.tggames.goballs) as an ad-supported offline-capable 3D arcade game. This Privacy Policy explains what data is processed when you use Balls Go!, how it is used, and the choices you have.
+tggames ("we", "our", or "us") built the mobile game "Balls Go!" (package com.tggames.goballs) as an ad-supported offline-capable 3D arcade game intended for players aged 13 and older. This Privacy Policy explains what data is processed when you use Balls Go!, how it is used, and the choices you have.
 
 2. INFORMATION STORED LOCALLY BY THE GAME
 Balls Go! does NOT require user registration, accounts, passwords, or cloud sign-in, and tggames does NOT collect, upload, or store your personal information on developer-owned servers.
@@ -15,39 +15,44 @@ Balls Go! does NOT require user registration, accounts, passwords, or cloud sign
 All gameplay progress and settings are stored strictly locally on your device using local application storage (WebView localStorage), including:
 - Unlocked levels, best completion times, scores, and star ratings
 - Virtual coin balance, unlocked ball skins, and ball stat upgrades
-- Daily reward streaks and Lucky Wheel availability
+- Daily reward streaks and Bonus Wheel availability
 - Optional local racer display name and audio/swipe sensitivity preferences
 
 You may delete all locally stored game data at any time by clearing the app's storage/cache in your device settings or uninstalling Balls Go!.
 
-3. ADVERTISING & THIRD-PARTY SERVICES (GOOGLE ADMOB & UMP SDK)
-To keep Balls Go! free to play, the Android application integrates Google AdMob (Google Mobile Ads SDK) and Google User Messaging Platform (UMP) SDK to display App Open, Adaptive Banner, Interstitial, Rewarded, and Rewarded Interstitial advertisements.
+3. ADVERTISING, MEDIATION & THIRD-PARTY SERVICES (GOOGLE ADMOB, UNITY ADS & UMP SDK)
+To keep Balls Go! free to play, the Android application integrates Google AdMob (Google Mobile Ads SDK) with Google User Messaging Platform (UMP) SDK and uses Unity Ads (provided by Unity Technologies) as a mediated advertising network to display Banner, Interstitial, Rewarded, and Rewarded Interstitial advertisements. Cold-launch App Open ads are disabled so ads never interfere with starting the app.
 
-When you use the Android app with an internet connection, Google and its advertising partners may automatically process limited technical and device signals in accordance with Google's Privacy Policy and Google AdMob disclosures, including:
-- Google Advertising ID (AD_ID permission on Android)
+Balls Go! is configured for a general audience aged 13 and older:
+- AdMob request configuration: tagForChildDirectedTreatment=false, tagForUnderAgeOfConsent=false, and a Teen (T) maximum ad content rating (non-immersive closable controls).
+- Consent-managed personalization: Google UMP collects GDPR / UK GDPR / applicable U.S. state privacy consent BEFORE Google AdMob and Unity Ads initialize. Personalized advertising is enabled only where permitted by law and user consent.
+- Unity Ads mediation: Receives setNonBehavioral=false before initialization and reads IAB TCF / Additional Consent / USPrivacy signals managed by Google UMP.
+
+When you use the Android app with an internet connection, Google AdMob and Unity Technologies (Unity Ads) may process limited technical signals for ad delivery, personalization (with consent), frequency capping, billing, fraud prevention, and compliance, including:
 - Device model, operating system version, language, and screen metrics
-- Approximate (coarse) IP-based location for regional ad delivery and compliance
-- Ad interaction events (impressions, clicks, rewards completed) and crash/performance diagnostics for fraud prevention and frequency capping
+- Approximate (coarse) IP-based location for regional ad delivery and consent compliance
+- Android Advertising ID (AD_ID permission on Android, where permitted by policy and user settings)
+- Ad interaction events (impressions, clicks, rewarded completions) and crash/performance diagnostics
 
-For users in regions where privacy consent regulations apply (such as the European Economic Area, the United Kingdom, and applicable U.S. states), Google's UMP consent dialog lets you choose between personalized and non-personalized ads before ads are requested, and you can update or withdraw your consent at any time using "Ad Privacy Choices" inside the game's Settings or Privacy Policy screen.
+For users in regions where privacy consent regulations apply (such as the European Economic Area, the United Kingdom, and applicable U.S. states), Google's UMP consent dialog manages consent preferences, and you can review or update them at any time using "Ad Privacy Choices" inside the game's Settings or Privacy Policy screen.
 
 4. OFFLINE FUNCTIONALITY
-All 3D models, textures, level layouts, sound effects, music, and thumbnails are bundled inside the application package. Core gameplay works completely offline without requiring network access. Network connectivity is used only by Google AdMob to load and serve advertisements and manage consent preferences.
+All 3D models, textures, level layouts, sound effects, music, and thumbnails are bundled inside the application package. Core gameplay works completely offline without requiring network access. Network connectivity is used only by Google AdMob and mediated Unity Ads to load and serve advertisements and manage consent preferences.
 
-5. CHILDREN'S PRIVACY
-Balls Go! configures Google AdMob with a general-audience maximum ad content rating ("General"). tggames does not knowingly collect personally identifiable information from children under 13 (or the applicable age of digital consent in your jurisdiction). If you believe personal information has inadvertently been provided to us, please contact us at tahadev8515@gmail.com so we can promptly assist you.
+5. AUDIENCE & CHILDREN'S PRIVACY
+Balls Go! is intended for a general audience aged 13 and older and is not directed to children under 13. tggames does not knowingly collect personally identifiable information from children under 13 (or the applicable age of digital consent in your jurisdiction). If you believe personal information has inadvertently been provided to us, please contact us at tahadev8515@gmail.com so we can promptly assist you.
 
 6. YOUR PRIVACY RIGHTS & CONTROLS
-Depending on your location (including GDPR / UK GDPR and CCPA / CPRA), you have the right to:
-- Manage or withdraw personalized ad consent via the in-app "Ad Privacy Choices" option
+Depending on your location (including GDPR / UK GDPR, CCPA / CPRA, and other U.S. state privacy laws), you have the right to:
+- Manage or withdraw ad consent via the in-app "Ad Privacy Choices" option
 - Reset or delete your Android Advertising ID at any time through your device settings (Settings > Google > Ads)
 - Delete all local game progress by clearing app data or uninstalling the application
 
 7. SECURITY
-Because game progress stays locally on your device and ad SDK traffic is transmitted over encrypted HTTPS (cleartext HTTP traffic is disabled), we apply industry-standard safeguards to minimize data exposure.
+Because game progress stays locally on your device and ad SDK traffic (Google AdMob & Unity Ads) is transmitted over encrypted HTTPS (cleartext HTTP traffic is disabled), we apply industry-standard safeguards to minimize data exposure.
 
 8. CHANGES TO THIS PRIVACY POLICY
-We may update this Privacy Policy from time to time to reflect app updates or legal requirements. Any updates will be reflected in this file and inside the in-app Privacy Policy screen with an updated Effective Date.
+We may update this Privacy Policy from time to time to reflect app updates, mediation changes, or legal requirements. Any updates will be reflected in this file and inside the in-app Privacy Policy screen with an updated Effective Date.
 
 9. CONTACT US
 If you have any questions, requests, or privacy concerns regarding Balls Go!, please contact:

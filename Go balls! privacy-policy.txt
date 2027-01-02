@@ -1,43 +1,51 @@
-PRIVACY POLICY — BALLS GO!
+PRIVACY POLICY — BALLS GO! (Go Balls: Rolling Ball Run)
 
-Effective Date: December 29, 2026
-Application Name: Balls Go!
+Effective Date: January 2, 2027
+Application Name: Balls Go! (Google Play: Go Balls: Rolling Ball Run)
 Package ID: com.tggames.goballs
-Developer / Publisher: tggames
+Developer / Publisher: tggames (Taha Hayyat)
 Contact Email: tahadev8515@gmail.com
 
 1. OVERVIEW
-tggames ("we", "our", or "us") built the mobile game "Balls Go!" (package com.tggames.goballs) as an ad-supported offline-capable 3D arcade game intended for players aged 13 and older. This Privacy Policy explains what data is processed when you use Balls Go!, how it is used, and the choices you have.
+tggames ("we", "our", or "us") built the mobile game "Balls Go!" (listed on Google Play as "Go Balls: Rolling Ball Run", package com.tggames.goballs) as an ad-supported offline-capable 3D arcade game intended for a general audience aged 13 and older. This Privacy Policy explains what stays locally on your device, how third-party advertising and consent SDKs work inside the Android app, and the privacy choices available to you.
 
 2. INFORMATION STORED LOCALLY BY THE GAME
-Balls Go! does NOT require user registration, accounts, passwords, or cloud sign-in, and tggames does NOT collect, upload, or store your personal information on developer-owned servers.
+Balls Go! does NOT require user registration, accounts, passwords, or cloud sign-in, and tggames does NOT collect, upload, sell, or store your personal information on developer-owned servers.
 
 All gameplay progress and settings are stored strictly locally on your device using local application storage (WebView localStorage), including:
 - Unlocked levels, best completion times, scores, and star ratings
-- Virtual coin balance, unlocked ball skins, and ball stat upgrades
-- Daily reward streaks and Bonus Wheel availability
+- Virtual coin balance, unlocked ball skins, and ball stat upgrades (Weight, Bounciness, Speed)
+- Daily reward streaks and Bonus Spin Wheel availability
 - Optional local racer display name and audio/swipe sensitivity preferences
+- Local aggregate ad diagnostics/impression counters (stored only on your device)
 
 You may delete all locally stored game data at any time by clearing the app's storage/cache in your device settings or uninstalling Balls Go!.
 
-3. ADVERTISING, MEDIATION & THIRD-PARTY SERVICES (GOOGLE ADMOB, UNITY ADS & UMP SDK)
-To keep Balls Go! free to play, the Android application integrates Google AdMob (Google Mobile Ads SDK) with Google User Messaging Platform (UMP) SDK and uses Unity Ads (provided by Unity Technologies) as a mediated advertising network to display Banner, Interstitial, Rewarded, and Rewarded Interstitial advertisements. Cold-launch App Open ads are disabled so ads never interfere with starting the app.
+3. ADVERTISING, MEDIATION & THIRD-PARTY SERVICES (GOOGLE ADMOB, MEDIATED PARTNERS & UMP SDK)
+To keep Balls Go! free to play, the Android application integrates Google AdMob (Google Mobile Ads SDK) with Google User Messaging Platform (UMP) SDK and uses mediated bidding advertising networks — Unity Ads (Unity Technologies), Meta Audience Network, and Liftoff Monetize (formerly Vungle) — to display Banner, Interstitial, Rewarded, and Rewarded Interstitial advertisements.
+- Cold-launch App Open ads are disabled so startup is never interrupted by ads.
+- Retry / Restart actions are ad-free; optional Rewarded ads are used for player-chosen revives and bonuses.
 
 Balls Go! is configured for a general audience aged 13 and older:
 - AdMob request configuration: tagForChildDirectedTreatment=false, tagForUnderAgeOfConsent=false, and a Teen (T) maximum ad content rating (non-immersive closable controls).
-- Consent-managed personalization: Google UMP collects GDPR / UK GDPR / applicable U.S. state privacy consent BEFORE Google AdMob and Unity Ads initialize. Personalized advertising is enabled only where permitted by law and user consent.
-- Unity Ads mediation: Receives setNonBehavioral=false before initialization and reads IAB TCF / Additional Consent / USPrivacy signals managed by Google UMP.
+- Consent-managed personalization: Google UMP collects GDPR / UK GDPR / applicable U.S. state privacy consent BEFORE Google AdMob and mediated ad networks initialize. Personalized advertising is enabled only where permitted by law and user consent.
+- Mediated bidding partners: Receive non-child-directed defaults where supported (Unity Ads setNonBehavioral=false) and read IAB TCF v2.2 / Additional Consent / USPrivacy signals managed by Google UMP.
 
-When you use the Android app with an internet connection, Google AdMob and Unity Technologies (Unity Ads) may process limited technical signals for ad delivery, personalization (with consent), frequency capping, billing, fraud prevention, and compliance, including:
+When you use the Android app with an internet connection, Google AdMob and its mediated advertising partners (Unity Ads, Meta Audience Network, and Liftoff Monetize / Vungle) may process limited technical signals for ad delivery, personalization (with consent), frequency capping, billing, fraud prevention, and compliance, including:
 - Device model, operating system version, language, and screen metrics
 - Approximate (coarse) IP-based location for regional ad delivery and consent compliance
-- Android Advertising ID (AD_ID permission on Android, where permitted by policy and user settings)
+- Android Advertising ID (com.google.android.gms.permission.AD_ID, where permitted by policy and user settings)
 - Ad interaction events (impressions, clicks, rewarded completions) and crash/performance diagnostics
 
 For users in regions where privacy consent regulations apply (such as the European Economic Area, the United Kingdom, and applicable U.S. states), Google's UMP consent dialog manages consent preferences, and you can review or update them at any time using "Ad Privacy Choices" inside the game's Settings or Privacy Policy screen.
 
-4. OFFLINE FUNCTIONALITY
-All 3D models, textures, level layouts, sound effects, music, and thumbnails are bundled inside the application package. Core gameplay works completely offline without requiring network access. Network connectivity is used only by Google AdMob and mediated Unity Ads to load and serve advertisements and manage consent preferences.
+4. OFFLINE FUNCTIONALITY & PERMISSIONS
+All 3D models, textures, level layouts, sound effects, music, and UI assets are bundled inside the application package. Core gameplay works completely offline without requiring network access.
+
+The Android app requests only the minimal permissions required for advertising and consent:
+- android.permission.INTERNET — used only by Google AdMob, UMP, and mediated ad networks
+- android.permission.ACCESS_NETWORK_STATE — checks connectivity before requesting ads
+- com.google.android.gms.permission.AD_ID — Android Advertising ID for ad delivery, frequency capping, fraud prevention, and consented personalization
 
 5. AUDIENCE & CHILDREN'S PRIVACY
 Balls Go! is intended for a general audience aged 13 and older and is not directed to children under 13. tggames does not knowingly collect personally identifiable information from children under 13 (or the applicable age of digital consent in your jurisdiction). If you believe personal information has inadvertently been provided to us, please contact us at tahadev8515@gmail.com so we can promptly assist you.
@@ -48,14 +56,20 @@ Depending on your location (including GDPR / UK GDPR, CCPA / CPRA, and other U.S
 - Reset or delete your Android Advertising ID at any time through your device settings (Settings > Google > Ads)
 - Delete all local game progress by clearing app data or uninstalling the application
 
-7. SECURITY
-Because game progress stays locally on your device and ad SDK traffic (Google AdMob & Unity Ads) is transmitted over encrypted HTTPS (cleartext HTTP traffic is disabled), we apply industry-standard safeguards to minimize data exposure.
+7. SECURITY & APP INTEGRITY
+Because game progress stays locally on your device and ad SDK traffic (Google AdMob & mediated ad networks) is transmitted over encrypted HTTPS (usesCleartextTraffic="false", mixed content disabled), we apply industry-standard safeguards to minimize data exposure. Android backups are disabled (allowBackup="false"). Balls Go! does not request REQUEST_INSTALL_PACKAGES, QUERY_ALL_PACKAGES, or external storage permissions, and does not self-update or download/install external APK or executable code (.dex, .jar, .so) outside Google Play.
 
-8. CHANGES TO THIS PRIVACY POLICY
+8. THIRD-PARTY PRIVACY POLICIES
+- Google (AdMob & UMP): https://policies.google.com/privacy | https://policies.google.com/technologies/partner-sites
+- Unity Ads: https://unity.com/legal/game-player-and-app-user-privacy-policy
+- Meta Audience Network: https://www.facebook.com/privacy/policy/
+- Liftoff Monetize (formerly Vungle): https://liftoff.ai/privacy-policy/
+
+9. CHANGES TO THIS PRIVACY POLICY
 We may update this Privacy Policy from time to time to reflect app updates, mediation changes, or legal requirements. Any updates will be reflected in this file and inside the in-app Privacy Policy screen with an updated Effective Date.
 
-9. CONTACT US
-If you have any questions, requests, or privacy concerns regarding Balls Go!, please contact:
-Developer: tggames
+10. CONTACT US
+If you have any questions, requests, or privacy concerns regarding Balls Go! (Go Balls: Rolling Ball Run), please contact:
+Developer: tggames (Taha Hayyat)
 Email: tahadev8515@gmail.com
 Package ID: com.tggames.goballs
